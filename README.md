@@ -69,7 +69,9 @@ negligible (η² = 0.0009). Summer songs score highest (0.613) and fall songs lo
 
 ## Data cleaning
 
-The source file has 32,503 rows.
+The data comes from
+[Billboard Hot 100 & Spotify Audio Features](https://www.kaggle.com/datasets/luthfimuthathohirin/billboard-hot-100-spotify-audio-features)
+on Kaggle, by luthfimuthathohirin. The source file has 32,503 rows.
 
 | Step | Rows removed | Rows left |
 |---|---:|---:|
