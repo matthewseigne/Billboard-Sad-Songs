@@ -1,0 +1,36 @@
+
+First match wins: hip-hop > r&b > country > rock > pop
+         share_80s  share_90s  valence_80s  valence_90s
+genre                                                  
+country      0.082      0.080        0.619        0.506
+hip-hop      0.023      0.241        0.711        0.614
+no tags      0.061      0.091        0.679        0.612
+other        0.028      0.034        0.687        0.638
+pop          0.056      0.127        0.686        0.635
+r&b          0.186      0.119        0.684        0.549
+rock         0.564      0.308        0.650        0.551
+All songs: total -0.079 = genre mix +0.018, within genres -0.097
+         share_80s  share_90s  valence_80s  valence_90s
+genre                                                  
+country      0.047      0.021        0.669        0.575
+hip-hop      0.021      0.270        0.746        0.615
+no tags      0.031      0.063        0.601        0.536
+other        0.013      0.021        0.630        0.592
+pop          0.064      0.146        0.695        0.562
+r&b          0.199      0.183        0.663        0.515
+rock         0.625      0.296        0.640        0.539
+Top 10: total -0.091 = genre mix +0.025, within genres -0.115
+
+First match wins: country > rock > r&b > hip-hop > pop
+All songs: total -0.079 = genre mix +0.017, within genres -0.095
+Top 10: total -0.091 = genre mix +0.020, within genres -0.110
+
+First match wins: pop > rock > country > r&b > hip-hop
+All songs: total -0.079 = genre mix +0.001, within genres -0.079
+Top 10: total -0.091 = genre mix +0.006, within genres -0.096
+
+Share of songs (sad = valence < 0.4)
+decade                        1980   1990
+very happy (valence >= 0.8)  0.342  0.198
+sad, energy >= 0.5           0.070  0.121
+sad, energy < 0.5            0.101  0.119

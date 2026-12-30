@@ -1,0 +1,25 @@
+Average peak (lower is better) and weeks on chart
+        songs_kept  peak_kept  weeks_kept  songs_missing  peak_missing  weeks_missing
+decade                                                                               
+1950           604       42.1         9.9            320          57.6            6.9
+1960          5222       45.2         8.1           1628          61.6            6.2
+1970          4210       42.9        10.5           1089          58.8            7.7
+1980          3504       38.0        13.1            609          52.9           10.4
+1990          2805       42.5        15.6            618          50.5           13.6
+2000          3123       44.5        15.8            295          49.9           11.2
+2010          4175       51.5        11.8            267          53.0            9.7
+2020           580       54.5         6.3            333          50.1            7.2
+
+Average valence, before and after adjusting for peak position
+        actual  adjusted
+decade                  
+1950     0.666     0.664
+1960     0.662     0.660
+1970     0.666     0.666
+1980     0.660     0.661
+1990     0.581     0.582
+2000     0.550     0.550
+2010     0.477     0.477
+2020     0.465     0.464
+
+Missing 1990s songs would need an average valence of 1.02 (max is 1)

@@ -1,0 +1,14 @@
+One-way ANOVA: F(3, 24219) = 7.05, p = 9.9e-05
+Eta squared = 0.0009, omega squared = 0.0007
+Levene's test for equal spread: p = 0.12
+Kruskal-Wallis: p = 0.00012
+
+Tukey HSD: difference in mean valence, adjusted p
+Winter - Spring: -0.007, p = 0.43
+Winter - Summer: -0.016, p = 0.0012
+Winter - Fall: +0.002, p = 0.98
+Spring - Summer: -0.010, p = 0.11
+Spring - Fall: +0.008, p = 0.21
+Summer - Fall: +0.018, p = 0.00019
+
+For comparison, decade: eta squared = 0.098
