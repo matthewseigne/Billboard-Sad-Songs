@@ -119,3 +119,5 @@ Run any script below the same way. The analysis scripts save their output in [re
 | `analysis_loudness.py` | Tests loudness as an explanation |
 | `analysis_season.py` | Runs the season ANOVA |
 | `plot_valence_by_*.py` | Draw the charts |
+
+Built with help from Claude Code; analysis decisions and verification are my own.
